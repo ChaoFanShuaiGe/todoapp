@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 水平方向分割线演示 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="水平方向分割线演示"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#EEEEEE"
+            android:divider="@drawable/line"
+            android:orientation="horizontal"
+            android:showDividers="middle"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#90CAF9"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 1" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#90CAF9"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 2" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#90CAF9"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 3" />
+        </LinearLayout>
+
+        <!-- 垂直方向分割线演示 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="垂直方向分割线演示"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#EEEEEE"
+            android:divider="@drawable/line"
+            android:orientation="vertical"
+            android:showDividers="middle|beginning|end"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#A5D6A7"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#A5D6A7"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 2" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#A5D6A7"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item 3" />
+        </LinearLayout>
+
+        <!-- 属性说明 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="属性说明：\n\n1. android:divider\n设置分割线的drawable资源\n\n2. android:showDividers\n控制分割线的显示位置：\n- middle：项目之间显示\n- beginning：在开始处显示\n- end：在结尾处显示\n- none：不显示分割线\n\n3. android:dividerPadding\n设置分割线的内边距"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>

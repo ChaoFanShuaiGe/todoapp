@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".demo.component.ToastDemoActivity">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/normalToastBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="普通Toast"/>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toastyBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toasty"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toastyBtn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toasty2"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toastyBtn3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toasty3"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toastyBtn4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toasty4"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/toastyBtn5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toasty5"/>
+
+
+</LinearLayout>
